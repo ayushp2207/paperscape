@@ -114,7 +114,7 @@
       "status": "skipped"
     },
     "https://iclr.cc/Conferences/2027": {
-      "fingerprint": "427113c88cc7eb8e",
+      "fingerprint": "ca68d1dbced93e66",
       "status": "ok"
     },
     "https://icml.cc": {
@@ -201,7 +201,7 @@
       "status": "ok"
     },
     "https://warwick.ac.uk/fac/sci/dcs/aamas2027/": {
-      "fingerprint": "2069d6a68eb13ff0",
+      "fingerprint": "9ec59b90c80e78c1",
       "status": "ok"
     },
     "https://wcnc2027.ieee-wcnc.org/": {
@@ -232,7 +232,7 @@
       "status": "ok"
     },
     "https://www.hotmobile.org/2027/": {
-      "fingerprint": "6044122ec64d9916",
+      "fingerprint": "b19e6dfee6f5a5d2",
       "status": "ok"
     },
     "https://www.ieeelcn.org": {
