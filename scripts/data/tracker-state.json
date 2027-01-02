@@ -12,7 +12,7 @@
       "status": "ok"
     },
     "https://2027.aclweb.org/": {
-      "fingerprint": "5a3e63d89da1819f",
+      "fingerprint": "d6dee7de6d8c4775",
       "status": "ok"
     },
     "https://2027.ieee-icra.org/": {
@@ -24,7 +24,7 @@
       "status": "ok"
     },
     "https://2027.ijcai.org/": {
-      "fingerprint": "68923fd8d4452648",
+      "fingerprint": "3b52fe99d9021b9d",
       "status": "ok"
     },
     "https://2027.naacl.org/": {
@@ -107,7 +107,7 @@
       "status": "ok"
     },
     "https://icdcs2027.icdcs.org/": {
-      "fingerprint": "d1b2cdd7a482bb99",
+      "fingerprint": "894f17058bb97a2e",
       "status": "ok"
     },
     "https://icdm2027-website.onrender.com/": {
@@ -255,7 +255,7 @@
       "status": "blocked"
     },
     "https://www2027.thewebconf.org/": {
-      "fingerprint": "2b5e7d4f6d06f00a",
+      "fingerprint": "1fe9fc62a5070aa9",
       "status": "ok"
     }
   },
